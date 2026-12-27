@@ -34,18 +34,16 @@ The current release implements QGC message types for the LG290P and LG580P recei
 
 Sphinx API Documentation in HTML format is available at [https://www.semuconsulting.com/pyqgc/](https://www.semuconsulting.com/pyqgc/).
 
-Contributions _**from human beings**_ welcome - please refer to [CONTRIBUTING.MD](https://github.com/semuconsulting/pyqgc/blob/main/CONTRIBUTING.md). Feel free to discuss any proposed changes beforehand in the [Discussion Channel](https://github.com/semuconsulting/pyqgc/discussions/categories/ideas).
+Contributions welcome - please refer to [CONTRIBUTING.MD](https://github.com/semuconsulting/pyqgc/blob/main/CONTRIBUTING.md). Feel free to discuss any proposed changes beforehand in the [Discussion Channel](https://github.com/semuconsulting/pyqgc/discussions/categories/ideas).
 
 [Bug reports](https://github.com/semuconsulting/pyqgc/blob/main/.github/ISSUE_TEMPLATE/bug_report.md) and [Feature requests](https://github.com/semuconsulting/pyqgc/blob/main/.github/ISSUE_TEMPLATE/feature_request.md) - please use the templates provided. For general queries and advice, post a message to one of the [pyqgc Discussions](https://github.com/semuconsulting/pyqgc/discussions) channels.
-
-![No Copilot](https://github.com/semuconsulting/PyGPSClient/blob/main/images/nocopilot100.png?raw=true)
 
 ---
 ## <a name="installation">Installation</a>
 
 ![Python version](https://img.shields.io/pypi/pyversions/pyqgc.svg?style=flat)
 [![PyPI version](https://img.shields.io/pypi/v/pyqgc.svg?style=flat)](https://pypi.org/project/pyqgc/)
-[![PyPI downloads](https://github.com/semuconsulting/pygpsclient/blob/main/images/clickpy_top10.svg?raw=true)](https://clickpy.clickhouse.com/dashboard/pyqgc)
+![PyPI Downloads](https://img.shields.io/pypi/dm/pyqgc)
 
 `pyqgc` is compatible with Python>=3.10. In the following, `python3` & `pip` refer to the Python 3 executables. You may need to substitute `python` for `python3`, depending on your particular environment (*on Windows it's generally `python`*).
 
